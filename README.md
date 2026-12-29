@@ -14,7 +14,7 @@ Build beautiful, ATS-friendly resumes with creative templates. Choose your track
    npm run dev
    ```
 
-3. **Open [http://localhost:3000](http://localhost:3000)** to see the result.
+3. **Open [http://localhost:3000](http://localhost:3000)** to see the result as well as on vercel deployment.
 
 ## 🔐 Environment Variables
 
